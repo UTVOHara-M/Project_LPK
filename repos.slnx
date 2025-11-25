@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="ConsoleApp2/ConsoleApp2.csproj" />
+  <Project Path="LP_K/LP_K.csproj" />
+  <Project Path="Training/Training.csproj" />
+</Solution>

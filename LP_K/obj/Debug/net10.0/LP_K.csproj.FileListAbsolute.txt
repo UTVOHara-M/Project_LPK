@@ -1,0 +1,14 @@
+C:\Users\USR\source\repos\LP_K\bin\Debug\net10.0\LP_K.exe
+C:\Users\USR\source\repos\LP_K\bin\Debug\net10.0\LP_K.deps.json
+C:\Users\USR\source\repos\LP_K\bin\Debug\net10.0\LP_K.runtimeconfig.json
+C:\Users\USR\source\repos\LP_K\bin\Debug\net10.0\LP_K.dll
+C:\Users\USR\source\repos\LP_K\bin\Debug\net10.0\LP_K.pdb
+C:\Users\USR\source\repos\LP_K\obj\Debug\net10.0\LP_K.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\USR\source\repos\LP_K\obj\Debug\net10.0\LP_K.AssemblyInfoInputs.cache
+C:\Users\USR\source\repos\LP_K\obj\Debug\net10.0\LP_K.AssemblyInfo.cs
+C:\Users\USR\source\repos\LP_K\obj\Debug\net10.0\LP_K.csproj.CoreCompileInputs.cache
+C:\Users\USR\source\repos\LP_K\obj\Debug\net10.0\LP_K.dll
+C:\Users\USR\source\repos\LP_K\obj\Debug\net10.0\refint\LP_K.dll
+C:\Users\USR\source\repos\LP_K\obj\Debug\net10.0\LP_K.pdb
+C:\Users\USR\source\repos\LP_K\obj\Debug\net10.0\LP_K.genruntimeconfig.cache
+C:\Users\USR\source\repos\LP_K\obj\Debug\net10.0\ref\LP_K.dll
